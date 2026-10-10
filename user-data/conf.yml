@@ -340,6 +340,11 @@ sections:
       url: https://www.nutritionix.com/
       icon: https://pb.dashboardicons.com/api/files/community_gallery/efh6l5xv7kjo1li/nutritionix_9uiyleeggp.png
       target: newtab
+    - title: PageCrawl Price Tracking
+      description: Monitor Prices on a website and alert if it drops below a threshold
+      url: https://pagecrawl.io/app/pages
+      icon: favicon
+      target: newtab
     displayData:
       rows: 1
       cols: 1
