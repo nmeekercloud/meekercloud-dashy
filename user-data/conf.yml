@@ -343,7 +343,7 @@ sections:
     - title: PageCrawl Price Tracking
       description: Monitor Prices on a website and alert if it drops below a threshold
       url: https://pagecrawl.io/app/pages
-      icon: favicon
+      icon: https://pagecrawl.io/favicon.ico
       target: newtab
     displayData:
       rows: 1
