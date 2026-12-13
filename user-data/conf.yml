@@ -156,6 +156,11 @@ sections:
       icon: favicon
       url: https://myaccount.google.com/apppasswords
       target: newtab
+    - title: Wifi Heatmapper
+      description: Create Heatmap of your wifi signal. Also found on Github at: https://github.com/hnykda/wifi-heatmapper
+      url: https://wifi-heatmapper.danielalder.cz/
+      icon: https://wifi-heatmapper.danielalder.cz/favicon.ico
+      target: newtab
     - title: Win11Debloat
       description: Github Tool to remove bloatware and AI settings
       icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/windows-11.png
@@ -344,11 +349,6 @@ sections:
       description: Monitor Prices on a website and alert if it drops below a threshold
       url: https://pagecrawl.io/app/pages
       icon: https://pagecrawl.io/favicon.ico
-      target: newtab
-    - title: Wifi Heatmapper
-      description: Create Heatmap of your wifi signal. Also found on Github at: https://github.com/hnykda/wifi-heatmapper
-      url: https://wifi-heatmapper.danielalder.cz/
-      icon: https://wifi-heatmapper.danielalder.cz/favicon.ico
       target: newtab
     displayData:
       rows: 1
