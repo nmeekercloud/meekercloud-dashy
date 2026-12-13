@@ -345,6 +345,11 @@ sections:
       url: https://pagecrawl.io/app/pages
       icon: https://pagecrawl.io/favicon.ico
       target: newtab
+    - title: Wifi Heatmapper
+      description: Create Heatmap of your wifi signal. Also found on Github at: https://github.com/hnykda/wifi-heatmapper
+      url: https://wifi-heatmapper.danielalder.cz/
+      icon: https://wifi-heatmapper.danielalder.cz/favicon.ico
+      target: newtab
     displayData:
       rows: 1
       cols: 1
