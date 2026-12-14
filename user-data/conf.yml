@@ -201,7 +201,7 @@ sections:
     - title: TeamViewer Download
       description: Remote Support Software
       icon: favicon
-      url: https://download.teamviewer.com/download/TeamViewerQS_x64.exe?_gl=1*14x5w61*_gcl_aw*R0NMLjE3NzYxODI3MjEuQ2owS0NRand5X2ZPQmhDNkFSSXNBSEtGQjc5cEozdWlidmliS0dTbTJ5TUJobVVBRHdveVc5RUdxM3Z2RWxDcTR6RzR1dGstSUQ4ZU9tY2FBcG1ERUFMd193Y0I.*_gcl_au*ODc2NzM3MTc3LjE3NzYxODI3MDQ
+      url: https://download.teamviewer.com/download/TeamViewerQS_x64.exe
       target: newtab
     displayData:
       rows: 1
@@ -262,7 +262,7 @@ sections:
     - title: Skillable Azure Labs
       description: Azure Practice Labs (1 year access)
       icon: https://pb.dashboardicons.com/api/files/community_gallery/06xv0yml50bfqvm/skillable_logo_5aqi67z26z.png
-      url: https://learnondemandsystemsb2c.b2clogin.com/learnondemandsystemsb2c.onmicrosoft.com/b2c_1a_signup_signin_tms/oauth2/v2.0/authorize?client_id=c602a47c-ab93-480b-ac8d-cccf54c59797&redirect_uri=https%3A%2F%2Flms.learnondemand.net%2FAuthenticationProvider%2FOwinCallback&response_type=id_token&scope=openid%20profile%20email&state=OpenIdConnect.AuthenticationProperties%3DfckXoZEpHQTZZLeLI6_41j0i2cpJkq5MVPHcOuJHFvUkpI_2iE9B172vvKZZs6jDEgkMrvjc0VZYwuD8DkoHC7eHQru1XGEB36ECZ74pxEjUh1NDwUYgpEghQflVhlqKmV6YxP2Mb0zaMJWANnZNQ-zQG1LS5cpnWVf9hHOnRqwBly-pPSE_naojd98xZRmYnt5lmM3fRAOXT62g18kK2cOcjQiGhu2YGTRBxmvwukKGSvz_EWfUfXnsMXshZNyp-a6Hx8w2meggtcxDLgpfqYZV3BGy6iHTH_Ked24NN6vJgtEc&response_mode=form_post&nonce=639097396823715634.NjNlMjEzNDItMzk5OC00YjdlLWIwOTMtZDVkMWRhZGNmZDAzNjBhN2IwNjYtOGUyNC00ZjE0LTliN2ItOWE3OTNlYmNjNDVj&ui=tms&x-client-SKU=ID_NET472&x-client-ver=7.0.3.0
+      url: https://lms.learnondemand.net/
       target: newtab
     - title: Udemy Courses
       description: For any Udemy training course
@@ -284,7 +284,7 @@ sections:
     - title: AWS Text-to-Voice
       description: To create automated audio recordings
       icon: favicon
-      url: https://signin.aws.amazon.com/signin?redirect_uri=https%3A%2F%2Fus-east-1.console.aws.amazon.com%2Fpolly%2Fhome%2FSynthesizeSpeech%3Fca-oauth-flow-id%3D0f0c%26hashArgs%3D%2523%26isauthcode%3Dtrue%26oauthStart%3D1773685119921%26region%3Dus-east-1%26state%3DhashArgsFromTB_us-east-1_813d6ee1a1866fba&client_id=arn%3Aaws%3Asignin%3A%3A%3Aconsole%2Fpolly-tb&forceMobileApp=0&code_challenge=0FsuBbh0rBieKyyh-Ei4tMxKTRBkJRXDmqZsyW3il6g&code_challenge_method=SHA-256
+      url: https://console.aws.amazon.com/polly/home/SynthesizeSpeech
       target: newtab
     - title: FavIcon Tester
       description: Test a URL to verify it has a favicon
