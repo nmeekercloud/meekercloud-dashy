@@ -257,7 +257,7 @@ sections:
     - title: Microsoft Learn
       description: Microsoft Certs and Cert Tracking
       icon: favicon
-      url: https://learn.microsoft.com/en-us\
+      url: https://learn.microsoft.com/en-us
       target: newtab
     - title: Skillable Azure Labs
       description: Azure Practice Labs (1 year access)
