@@ -6,12 +6,13 @@ pageInfo:
 appConfig:
   auth:
     enableGuestAccess: True
-    users:
+    users: []
   theme: glass-2
   layout: vertical
   defaultOpeningMethod: newtab
   iconSize: small
-  colCount: 6
+  colCount: 7
+  contentMaxWidth: "100%"
 sections:
   - name: Projects
     icon: fas fa-code
@@ -57,6 +58,19 @@ sections:
       icon: fab fa-microsoft
       url: https://admin.microsoft.com
       target: newtab
+    - title: Azure Portal
+      url: https://portal.azure.com
+      icon: fas fa-server
+      target: newtab
+    - title: Defender/Security
+      description: Threat protection, detection, and response
+      url: https://security.microsoft.com
+      icon: fas fa-shield-virus
+      target: newtab
+    - title: Entra Portal
+      icon: fas fa-users
+      url: https://entra.microsoft.com
+      target: newtab
     - title: Exchange Admin
       url: https://admin.exchange.microsoft.com
       icon: fas fa-envelope
@@ -66,247 +80,36 @@ sections:
       url: https://security.microsoft.com/quarantine
       icon: fas fa-shield-alt
       target: newtab
-    - title: Entra Portal
-      icon: fas fa-users
-      url: https://entra.microsoft.com
-      target: newtab
-    - title: Azure Portal
-      url: https://portal.azure.com
-      icon: fas fa-server
-      target: newtab
-    - title: Purview/Compliance
-      description: Spam/Phishing Rules, DLP Policies, Retention Policies..
-      url: https://purview.microsoft.com
-      icon: fas fa-search
-      target: newtab
-    - title: Defender/Security
-      description: Threat protection, detection, and response
-      url: https://security.microsoft.com
-      icon: fas fa-shield-virus
-      target: newtab
     - title: Intune Portal
       url: https://intune.microsoft.com
       icon: fas fa-mobile-alt
-      target: newtab
-    - title: Power Platform
-      url: https://admin.powerplatform.microsoft.com
-      icon: fas fa-cogs
       target: newtab
     - title: Microsoft SSPR
       description: End user link to SSPR
       url: https://passwordreset.microsoftonline.com/
       icon: fas fa-key
       target: newtab
+    - title: Power Platform
+      url: https://admin.powerplatform.microsoft.com
+      icon: fas fa-cogs
+      target: newtab
+    - title: Purview/Compliance
+      description: Spam/Phishing Rules, DLP Policies, Retention Policies..
+      url: https://purview.microsoft.com
+      icon: fas fa-search
+      target: newtab
+    - title: Teams Admin
+      description: Teams Admin Portal
+      url: https://admin.teams.microsoft.com/
+      icon: fas fa-comment-dots
+      target: newtab
     displayData:
       rows: 1
       cols: 1
       collapsed: false
       hideForGuests: false
-  - name: IT Tools
+  - name: Email & Security
     icon: fas fa-wrench
-    items:
-    - title: MXToolBox
-      description: Domain/Email Record Verification
-      icon: favicon
-      url: https://mxtoolbox.com/
-      target: newtab
-    - title: Redsift DMARC, SPF, & DKIM
-      description: Domain/Email Verification Through Test Email
-      url: https://redsift.com/tools/investigate
-      icon: favicon
-      target: newtab
-    - title: Easy DMARC Policy Checker
-      description: Check SPF Records for domains and subdomains
-      url: https://easydmarc.com/tools/spf-lookup?
-      icon: favicon
-      target: newtab
-    - title: TOTP Virtual Tokens
-      description: Create virtual hardware OTP tokens
-      url: https://www.token2.ch/site/page/totp-toolset
-      icon: favicon
-      target: newtab
-    - title: TOTP QR Decoder
-      description: Retrieve OTP Secret from a QR Code
-      icon: favicon
-      url: https://www.token2.com/site/page/totp-qr-image-decoder
-      target: newtab
-    - title: AWS Text-to-Voice
-      description: To create automated audio recordings
-      icon: favicon
-      url: https://signin.aws.amazon.com/signin?redirect_uri=https%3A%2F%2Fus-east-1.console.aws.amazon.com%2Fpolly%2Fhome%2FSynthesizeSpeech%3Fca-oauth-flow-id%3D0f0c%26hashArgs%3D%2523%26isauthcode%3Dtrue%26oauthStart%3D1773685119921%26region%3Dus-east-1%26state%3DhashArgsFromTB_us-east-1_813d6ee1a1866fba&client_id=arn%3Aaws%3Asignin%3A%3A%3Aconsole%2Fpolly-tb&forceMobileApp=0&code_challenge=0FsuBbh0rBieKyyh-Ei4tMxKTRBkJRXDmqZsyW3il6g&code_challenge_method=SHA-256
-      target: newtab
-    - title: .WAV Converter
-      description: To convert files to .WAV file type
-      icon: fas fa-file-audio
-      url: https://g711.org/
-    - title: File Converter
-      description: Convertio File Converter
-      icon: favicon
-      url: https://convertio.co/png-ico/
-    - title: Scribe
-      description: Documentation Resource
-      icon: favicon
-      url: https://scribehow.com
-    - title: Google Admin Portal
-      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google.png
-      url: https://admin.google.com
-      target: newtab
-    - title: Google App Password Creation
-      description: Create an app password under the current account
-      icon: favicon
-      url: https://myaccount.google.com/apppasswords
-      target: newtab
-    - title: Wifi Heatmapper
-      description: Create Heatmap of your wifi signal. Also found on Github at: https://github.com/hnykda/wifi-heatmapper
-      url: https://wifi-heatmapper.danielalder.cz/
-      icon: https://wifi-heatmapper.danielalder.cz/favicon.ico
-      target: newtab
-    - title: Win11Debloat
-      description: Github Tool to remove bloatware and AI settings
-      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/windows-11.png
-      url: https://github.com/raphire/win11debloat
-      target: newtab
-    - title: TailScale
-      description: Free VPN Network
-      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tailscale-light.png
-      url: https://login.tailscale.com
-      target: newtab
-    - title: Icon Database
-      description: Database of official icons for dashboard use
-      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dashboard-icons.png
-      url: https://dashboardicons.com/icons
-      target: newtab
-    - title: Font Awesome Icons
-      description: Database of generic icons
-      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/fontawesome.png
-      url: https://fontawesome.com/
-      target: newtab
-    - title: FavIcon Tester
-      description: Test a URL to verify it has a favicon
-      icon: favicon
-      url: https://devtoollab.com/tools/favicon-checker
-      target: newtab
-    displayData:
-      rows: 1
-      cols: 1
-      collapsed: false
-      hideForGuests: false
-  - name: Warranty/Support
-    icon: fas fa-headset
-    items:
-    - title: TeamViewer Download
-      description: Remote Support Software
-      icon: favicon
-      url: https://download.teamviewer.com/download/TeamViewerQS_x64.exe?_gl=1*14x5w61*_gcl_aw*R0NMLjE3NzYxODI3MjEuQ2owS0NRand5X2ZPQmhDNkFSSXNBSEtGQjc5cEozdWlidmliS0dTbTJ5TUJobVVBRHdveVc5RUdxM3Z2RWxDcTR6RzR1dGstSUQ4ZU9tY2FBcG1ERUFMd193Y0I.*_gcl_au*ODc2NzM3MTc3LjE3NzYxODI3MDQ
-      target: newtab
-    - title: Dell
-      description: Dell Warranty Check
-      icon: favicon
-      url: https://www.dell.com/support/home/en-us
-      target: newtab
-    - title: Lenovo
-      description: Lenovo Warranty Lookup
-      icon: favicon
-      url: https://pcsupport.lenovo.com/us/en/warranty-lookup#/
-      target: newtab
-    - title: HP
-      description: HP Warranty Lookup
-      icon: favicon
-      url: https://support.hp.com/us-en/check-warranty
-      target: newtab
-    - title: Asus
-      description: Asus Support Portal
-      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/asus.png
-      url: https://www.asus.com/us/support/warranty-status-inquiry/
-      target: newtab
-    - title: Cisco TAC Support
-      description: Create/Manage Cisco Support Cases
-      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cisco.png
-      url: https://www.cisco.com/c/en/us/support/index.html
-      target: newtab
-    - title: Cisco Coverage Checker
-      description: Cisco Warranty Lookup
-      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cisco.png
-      url: https://cway.cisco.com/sncheck/
-      target: newtab
-    - title: Cisco RMA Portal
-      description: Cisco Hardware Repairs
-      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cisco.png
-      url: https://ibpa-gssc.cisco.com/rma/home/
-      target: newtab
-    displayData:
-      rows: 1
-      cols: 1
-      collapsed: false
-      hideForGuests: false
-  - name: Training Resources
-    icon: fas fa-award
-    items:
-    - title: Credly Certs
-      description: Collection of my IT Certs (Microsoft Not included)
-      url: https://www.credly.com/earner/dashboard
-      icon: favicon
-      target: newtab
-    - title: Cisco CertMetrics
-      description: Manage Cisco Certs, Exams, and Renewals
-      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cisco.png
-      url: https://cp.certmetrics.com/cisco/en/home/dashboard
-      target: newtab
-    - title: Cisco Continuing Education
-      description: Cisco Continuing Education Portal for Cert Renewals
-      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cisco.png
-      url: https://ce.cisco.com/
-    - title: Cisco Cert Roadmap
-      description: Cisco Certification Paths
-      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cisco.png
-      url: https://www.cisco.com/c/dam/en_us/training-events/certifications/career-path.pdf
-      target: newtab
-    - title: Microsoft Learn
-      description: Microsoft Certs and Cert Tracking
-      icon: favicon
-      url: https://learn.microsoft.com/en-us\
-      target: newtab
-    - title: Azure Cert Roadmap
-      description: Azure Certification Paths
-      icon: favicon
-      url: https://k21academy.com/azure-cloud/azure-certification-learning-path/
-      target: newtab
-    - title: Microsoft Cert Roadmap
-      description: Microsoft Certification Paths - 2026
-      icon: favicon
-      url: https://www.certificationcamps.com/wp-content/uploads/microsoft-certifications-roadmap-2026-scaled.webp
-      target: newtab
-    - title: Full Cert Roadmap - Paul Jerimy
-      description: Full Certification Paths - Updated 2024
-      icon: favicon
-      url: https://pauljerimy.com/security-certification-roadmap
-      target: newtab
-    - title: Skillable Azure Labs
-      description: Azure Practice Labs (1 year access)
-      icon: https://pb.dashboardicons.com/api/files/community_gallery/06xv0yml50bfqvm/skillable_logo_5aqi67z26z.png
-      url: https://learnondemandsystemsb2c.b2clogin.com/learnondemandsystemsb2c.onmicrosoft.com/b2c_1a_signup_signin_tms/oauth2/v2.0/authorize?client_id=c602a47c-ab93-480b-ac8d-cccf54c59797&redirect_uri=https%3A%2F%2Flms.learnondemand.net%2FAuthenticationProvider%2FOwinCallback&response_type=id_token&scope=openid%20profile%20email&state=OpenIdConnect.AuthenticationProperties%3DfckXoZEpHQTZZLeLI6_41j0i2cpJkq5MVPHcOuJHFvUkpI_2iE9B172vvKZZs6jDEgkMrvjc0VZYwuD8DkoHC7eHQru1XGEB36ECZ74pxEjUh1NDwUYgpEghQflVhlqKmV6YxP2Mb0zaMJWANnZNQ-zQG1LS5cpnWVf9hHOnRqwBly-pPSE_naojd98xZRmYnt5lmM3fRAOXT62g18kK2cOcjQiGhu2YGTRBxmvwukKGSvz_EWfUfXnsMXshZNyp-a6Hx8w2meggtcxDLgpfqYZV3BGy6iHTH_Ked24NN6vJgtEc&response_mode=form_post&nonce=639097396823715634.NjNlMjEzNDItMzk5OC00YjdlLWIwOTMtZDVkMWRhZGNmZDAzNjBhN2IwNjYtOGUyNC00ZjE0LTliN2ItOWE3OTNlYmNjNDVj&ui=tms&x-client-SKU=ID_NET472&x-client-ver=7.0.3.0
-      target: newtab
-    - title: Udemy Courses
-      description: For any Udemy training course
-      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/udemy-light.png
-      url: https://www.udemy.com/
-      target: newtab
-    - title: Jeremy's IT Lab
-      description: For CCNA and CCNP training
-      icon: favicon
-      url: https://courses.jeremysitlab.com/
-      target: newtab
-    - title: IT Career Pathways
-      description: Explore different IT career paths and certification options
-      icon: favicon
-      url: https://www.cyberseek.org/pathway.html
-    displayData:
-      rows: 1
-      cols: 1
-      collapsed: false
-      hideForGuests: false
-  - name: Other
-    icon: fas fa-random
     items:
     - title: BitWarden
       description: Password Manager
@@ -318,28 +121,217 @@ sections:
       icon: favicon
       url: https://bitwarden.com/passphrase-generator/#passphrase-generator
       target: newtab
-    - title: Perplexity AI
-      icon: favicon
-      url: https://www.perplexity.ai/spaces
-      target: newtab
-    - title: ChatGPT
-      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/chatgpt.png
-      url: https://chatgpt.com/
-      target: newtab
-    - title: Claude AI
-      icon: https://cdn.jsdelivr.net/gh/selfhst/icons/svg/claude.svg
-      url: https://claude.ai/
-      target: newtab
-    - title: ZType
-      description: Fun Typing Game
-      url: https://zty.pe/
+    - title: Easy DMARC Policy Checker
+      description: Check SPF Records for domains and subdomains
+      url: https://easydmarc.com/tools/spf-lookup?
       icon: favicon
       target: newtab
-    - title: PTO Planner
-      description: PTO Planner/Calculator Tool
-      url: https://pto-planner.com/
-      icon: https://pb.dashboardicons.com/api/files/community_gallery/02h3uyueokrnqj1/pto_planner_1b1pccfozx.png
+    - title: Google Admin Portal
+      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google.png
+      url: https://admin.google.com
       target: newtab
+    - title: Google App Password Creation
+      description: Create an app password under the current account
+      icon: favicon
+      url: https://myaccount.google.com/apppasswords
+      target: newtab
+    - title: MXToolBox
+      description: Domain/Email Record Verification
+      icon: favicon
+      url: https://mxtoolbox.com/
+      target: newtab
+    - title: Redsift DMARC, SPF, & DKIM
+      description: Domain/Email Verification Through Test Email
+      url: https://redsift.com/tools/investigate
+      icon: favicon
+      target: newtab
+    - title: TOTP QR Decoder
+      description: Retrieve OTP Secret from a QR Code
+      icon: favicon
+      url: https://www.token2.com/site/page/totp-qr-image-decoder
+      target: newtab
+    - title: TOTP Virtual Tokens
+      description: Create virtual hardware OTP tokens
+      url: https://www.token2.ch/site/page/totp-toolset
+      icon: favicon
+      target: newtab
+    displayData:
+      rows: 1
+      cols: 1
+      collapsed: false
+      hideForGuests: false
+  - name: Warranty/Support
+    icon: fas fa-headset
+    items:
+    - title: Asus
+      description: Asus Support Portal
+      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/asus.png
+      url: https://www.asus.com/us/support/warranty-status-inquiry/
+      target: newtab
+    - title: Cisco Coverage Checker
+      description: Cisco Warranty Lookup
+      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cisco.png
+      url: https://cway.cisco.com/sncheck/
+      target: newtab
+    - title: Cisco RMA Portal
+      description: Cisco Hardware Repairs
+      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cisco.png
+      url: https://ibpa-gssc.cisco.com/rma/home/
+      target: newtab
+    - title: Cisco TAC Support
+      description: Create/Manage Cisco Support Cases
+      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cisco.png
+      url: https://www.cisco.com/c/en/us/support/index.html
+      target: newtab
+    - title: Dell
+      description: Dell Warranty Check
+      icon: favicon
+      url: https://www.dell.com/support/home/en-us
+      target: newtab
+    - title: HP
+      description: HP Warranty Lookup
+      icon: favicon
+      url: https://support.hp.com/us-en/check-warranty
+      target: newtab
+    - title: Lenovo
+      description: Lenovo Warranty Lookup
+      icon: favicon
+      url: https://pcsupport.lenovo.com/us/en/warranty-lookup#/
+      target: newtab
+    - title: TeamViewer Download
+      description: Remote Support Software
+      icon: favicon
+      url: https://download.teamviewer.com/download/TeamViewerQS_x64.exe?_gl=1*14x5w61*_gcl_aw*R0NMLjE3NzYxODI3MjEuQ2owS0NRand5X2ZPQmhDNkFSSXNBSEtGQjc5cEozdWlidmliS0dTbTJ5TUJobVVBRHdveVc5RUdxM3Z2RWxDcTR6RzR1dGstSUQ4ZU9tY2FBcG1ERUFMd193Y0I.*_gcl_au*ODc2NzM3MTc3LjE3NzYxODI3MDQ
+      target: newtab
+    displayData:
+      rows: 1
+      cols: 1
+      collapsed: false
+      hideForGuests: false
+  - name: Training Resources
+    icon: fas fa-award
+    items:
+    - title: Azure Cert Roadmap
+      description: Azure Certification Paths
+      icon: favicon
+      url: https://k21academy.com/azure-cloud/azure-certification-learning-path/
+      target: newtab
+    - title: Cisco Cert Roadmap
+      description: Cisco Certification Paths
+      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cisco.png
+      url: https://www.cisco.com/c/dam/en_us/training-events/certifications/career-path.pdf
+      target: newtab
+    - title: Cisco CertMetrics
+      description: Manage Cisco Certs, Exams, and Renewals
+      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cisco.png
+      url: https://cp.certmetrics.com/cisco/en/home/dashboard
+      target: newtab
+    - title: Cisco Continuing Education
+      description: Cisco Continuing Education Portal for Cert Renewals
+      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cisco.png
+      url: https://ce.cisco.com/
+    - title: Credly Certs
+      description: Collection of my IT Certs (Microsoft Not included)
+      url: https://www.credly.com/earner/dashboard
+      icon: favicon
+      target: newtab
+    - title: Full Cert Roadmap - Paul Jerimy
+      description: Full Certification Paths - Updated 2024
+      icon: favicon
+      url: https://pauljerimy.com/security-certification-roadmap
+      target: newtab
+    - title: IT Career Pathways
+      description: Explore different IT career paths and certification options
+      icon: favicon
+      url: https://www.cyberseek.org/pathway.html
+    - title: Jeremy's IT Lab
+      description: For CCNA and CCNP training
+      icon: favicon
+      url: https://courses.jeremysitlab.com/
+      target: newtab
+    - title: Microsoft Cert Roadmap
+      description: Microsoft Certification Paths - 2026
+      icon: favicon
+      url: https://www.certificationcamps.com/wp-content/uploads/microsoft-certifications-roadmap-2026-scaled.webp
+      target: newtab
+    - title: Microsoft Learn
+      description: Microsoft Certs and Cert Tracking
+      icon: favicon
+      url: https://learn.microsoft.com/en-us\
+      target: newtab
+    - title: Skillable Azure Labs
+      description: Azure Practice Labs (1 year access)
+      icon: https://pb.dashboardicons.com/api/files/community_gallery/06xv0yml50bfqvm/skillable_logo_5aqi67z26z.png
+      url: https://learnondemandsystemsb2c.b2clogin.com/learnondemandsystemsb2c.onmicrosoft.com/b2c_1a_signup_signin_tms/oauth2/v2.0/authorize?client_id=c602a47c-ab93-480b-ac8d-cccf54c59797&redirect_uri=https%3A%2F%2Flms.learnondemand.net%2FAuthenticationProvider%2FOwinCallback&response_type=id_token&scope=openid%20profile%20email&state=OpenIdConnect.AuthenticationProperties%3DfckXoZEpHQTZZLeLI6_41j0i2cpJkq5MVPHcOuJHFvUkpI_2iE9B172vvKZZs6jDEgkMrvjc0VZYwuD8DkoHC7eHQru1XGEB36ECZ74pxEjUh1NDwUYgpEghQflVhlqKmV6YxP2Mb0zaMJWANnZNQ-zQG1LS5cpnWVf9hHOnRqwBly-pPSE_naojd98xZRmYnt5lmM3fRAOXT62g18kK2cOcjQiGhu2YGTRBxmvwukKGSvz_EWfUfXnsMXshZNyp-a6Hx8w2meggtcxDLgpfqYZV3BGy6iHTH_Ked24NN6vJgtEc&response_mode=form_post&nonce=639097396823715634.NjNlMjEzNDItMzk5OC00YjdlLWIwOTMtZDVkMWRhZGNmZDAzNjBhN2IwNjYtOGUyNC00ZjE0LTliN2ItOWE3OTNlYmNjNDVj&ui=tms&x-client-SKU=ID_NET472&x-client-ver=7.0.3.0
+      target: newtab
+    - title: Udemy Courses
+      description: For any Udemy training course
+      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/udemy-light.png
+      url: https://www.udemy.com/
+      target: newtab
+    displayData:
+      rows: 1
+      cols: 1
+      collapsed: false
+      hideForGuests: false
+  - name: Tools & Utilities
+    icon: fas fa-wrench
+    items:
+    - title: .WAV Converter
+      description: To convert files to .WAV file type
+      icon: fas fa-file-audio
+      url: https://g711.org/
+    - title: AWS Text-to-Voice
+      description: To create automated audio recordings
+      icon: favicon
+      url: https://signin.aws.amazon.com/signin?redirect_uri=https%3A%2F%2Fus-east-1.console.aws.amazon.com%2Fpolly%2Fhome%2FSynthesizeSpeech%3Fca-oauth-flow-id%3D0f0c%26hashArgs%3D%2523%26isauthcode%3Dtrue%26oauthStart%3D1773685119921%26region%3Dus-east-1%26state%3DhashArgsFromTB_us-east-1_813d6ee1a1866fba&client_id=arn%3Aaws%3Asignin%3A%3A%3Aconsole%2Fpolly-tb&forceMobileApp=0&code_challenge=0FsuBbh0rBieKyyh-Ei4tMxKTRBkJRXDmqZsyW3il6g&code_challenge_method=SHA-256
+      target: newtab
+    - title: FavIcon Tester
+      description: Test a URL to verify it has a favicon
+      icon: favicon
+      url: https://devtoollab.com/tools/favicon-checker
+      target: newtab
+    - title: File Converter
+      description: Convertio File Converter
+      icon: favicon
+      url: https://convertio.co/png-ico/
+    - title: Font Awesome Icons
+      description: Database of generic icons
+      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/fontawesome.png
+      url: https://fontawesome.com/
+      target: newtab
+    - title: Icon Database
+      description: Database of official icons for dashboard use
+      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dashboard-icons.png
+      url: https://dashboardicons.com/icons
+      target: newtab
+    - title: Scribe
+      description: Documentation Resource
+      icon: favicon
+      url: https://scribehow.com
+    - title: TailScale
+      description: Free VPN Network
+      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tailscale-light.png
+      url: https://login.tailscale.com
+      target: newtab
+    - title: Wifi Heatmapper
+      description: "Create Heatmap of your wifi signal. Also found on Github at: https://github.com/hnykda/wifi-heatmapper"
+      url: https://wifi-heatmapper.danielalder.cz/
+      icon: https://wifi-heatmapper.danielalder.cz/favicon.ico
+      target: newtab
+    - title: Win11Debloat
+      description: Github Tool to remove bloatware and AI settings
+      icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/windows-11.png
+      url: https://github.com/raphire/win11debloat
+      target: newtab
+    displayData:
+      rows: 1
+      cols: 1
+      collapsed: false
+      hideForGuests: false
+  - name: Personal
+    icon: fas fa-random
+    items:
     - title: Nutritionix
       description: Nutrition Macro Tracking
       url: https://www.nutritionix.com/
@@ -349,6 +341,16 @@ sections:
       description: Monitor Prices on a website and alert if it drops below a threshold
       url: https://pagecrawl.io/app/pages
       icon: https://pagecrawl.io/favicon.ico
+      target: newtab
+    - title: PTO Planner
+      description: PTO Planner/Calculator Tool
+      url: https://pto-planner.com/
+      icon: https://pb.dashboardicons.com/api/files/community_gallery/02h3uyueokrnqj1/pto_planner_1b1pccfozx.png
+      target: newtab
+    - title: ZType
+      description: Fun Typing Game
+      url: https://zty.pe/
+      icon: favicon
       target: newtab
     displayData:
       rows: 1
